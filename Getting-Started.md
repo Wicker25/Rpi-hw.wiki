@@ -12,8 +12,8 @@
 - **cmake** 2.6 or higher.
 - **doxygen** (required only if you want to build the documentation locally).
 
-## <a name="how-to-install-rpi-hw"/> Building with CMake
+## <a name="building-with-cmake"/> Building with CMake
 
-## <a name="building-with-cmake"/> How to use Rpi-hw
+## <a name="how-to-use-rpi-hw"/> How to use Rpi-hw
 
 ## <a name="references"/> References

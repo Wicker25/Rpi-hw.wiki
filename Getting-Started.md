@@ -25,14 +25,14 @@ To get the latest source of Rpi-hw library, you can just clone its git repositor
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
-Otherwise, you can download it as a compressed archive and exctract it with these commands:
+Otherwise, you can download it as a compressed archive and extract it with these commands:
 ```text
 $ wget https://github.com/Wicker25/Rpi-hw/archive/master.tar.gz -O rpi-hw.tar.gz
 $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="building-with-cmake"/> Building with CMake
-First of all, move into source directory:
+First of all, move into the source directory:
 ```text
 $ cd Rpi-hw-*
 ```

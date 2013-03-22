@@ -21,7 +21,7 @@ $ sudo apt-get install g++ cmake doxygen
 ```
 
 ## <a name="get-the-latest-release"/> Get the latest release
-To get the latest source of Rpi-hw library, you can cloning its git repository:
+To get the latest source of Rpi-hw library, you can just clone its git repository:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```

@@ -55,7 +55,7 @@ $ sudo make install
 If you're using a Debian-based system, including Raspbian, you should think about using `checkinstall` instead of `make install` to build and install a Debian package of the library.
 
 ## <a name="building-the-examples"/> Building the examples
-The source of Rpi-hw library includes some examples that show how the it works. You can build all examples at once using the following commands:
+The source of Rpi-hw library includes some examples that show how the library works. You can build all examples at once using the following commands:
 ```text
 $ cd examples
 $ cmake .

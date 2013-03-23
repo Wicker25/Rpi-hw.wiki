@@ -4,8 +4,8 @@
 - [Requirements](#requirements)
 - [Get the latest release](#get-the-latest-release)
 - [Building with CMake](#building-with-cmake)
-- [Install the library](#install-the-library)
-- [How to use Rpi-hw](#how-to-use-rpi-hw)
+- [Installing the library](#installing-the-library)
+- [Building the examples](#building-the-examples)
 - [References](#references)
 
 ## <a name="introduction"/> Introduction
@@ -21,7 +21,7 @@ $ sudo apt-get install g++ cmake doxygen
 ```
 
 ## <a name="get-the-latest-release"/> Get the latest release
-To get the latest source of Rpi-hw library, you can just clone its git repository:
+To get the latest source of Rpi-hw library, you can easily clone its git repository:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
@@ -34,7 +34,7 @@ $ tar -zxvf rpi-hw.tar.gz
 ## <a name="building-with-cmake"/> Building with CMake
 First of all, move into the source directory:
 ```text
-$ cd Rpi-hw-*
+$ cd Rpi-hw*
 ```
 Then, compile the library using `cmake`:
 ```text
@@ -45,12 +45,17 @@ You can also build the documentation of the library by running `doxygen`:
 ```text
 $ make doc
 ```
-## <a name="install-the-library"/> Install the library
+## <a name="installing-the-library"/> Installing the library
 ```text
 $ sudo make install
 ```
 
-## <a name="how-to-use-rpi-hw"/> How to use Rpi-hw
+## <a name="building-the-examples"/> Building the examples
+```text
+$ cd examples
+$ cmake .
+$ make
+```
 
 ## <a name="references"/> References
 

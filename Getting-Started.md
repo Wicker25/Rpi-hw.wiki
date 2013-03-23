@@ -1,7 +1,7 @@
 **[Home](Home) > [Getting Started](Getting Started)**
 
 - [Introduction](#introduction)
-- [Requirements](#requirements)
+- [Prerequisites](#prerequisites)
 - [Get the latest release](#get-the-latest-release)
 - [Building with CMake](#building-with-cmake)
 - [Installing the library](#installing-the-library)
@@ -10,7 +10,7 @@
 ## <a name="introduction"/> Introduction
 (Work in progress..)
 
-## <a name="requirements"/> Requirements
+## <a name="prerequisites"/> Prerequisites
 To compile and install Rpi-hw library on your Raspberry Pi you need some dependencies:
 
 - **gcc** (or your favorite C++ compiler)

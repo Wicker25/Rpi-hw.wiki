@@ -49,7 +49,7 @@ Similarly, you can compile the library without *FreeType* or *GraphicsImage++* s
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
-Finally, compile the library using `make`:
+Finally, compile the entire library using `make`:
 ```text
 $ make
 ```

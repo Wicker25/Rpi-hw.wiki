@@ -12,9 +12,9 @@ To compile and install Rpi-hw library on your Raspberry Pi you need some depende
 - **gcc** (or your favorite C++ compiler)
 - **cmake** (2.6 or higher)
 - **doxygen** (only if you want to build the documentation locally)
-- **UTF8-CPP** (to support UTF-8 string, **built-in**)
-- **freetype6** (to support standard fonts, **optional**)
-- **graphicsmagick++** (to support Magick++ API, **optional**)
+- **UTF8-CPP** - to use UTF-8 string (built-in)
+- **FreeType** - to support standard fonts (optional)
+- **GraphicsMagick++** - to handle several image formats (optional)
 
 On Raspbian (or Debian), you can install these at once using `apt`:
 ```text
@@ -37,9 +37,20 @@ Once you have the source code and the dependencies, you can build the current ve
 ```text
 $ cd Rpi-hw*
 ```
-Then, compile the library using `cmake` and `make`:
+Then, run `cmake` to generate the makefiles:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr
+```
+It's possible to specify manually the Raspberry Pi Revision adding the directive `RPI_REVISION`. For example:
+```text
+$ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
+```
+Similarly, you can compile the library without *FreeType* or *GraphicsImage++* support, through the directives `USE_FREETYPE` and `USE_MAGICK`. For example:
+```text
+$ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
+```
+Finally, compile the library using `make`:
+```text
 $ make
 ```
 You can also build the documentation of the library by running `doxygen`:

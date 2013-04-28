@@ -28,7 +28,7 @@ main( int argc, char *args[] ) {
     // Set the output pin to the led
     io.setup( 11, gpio::OUTPUT );
 
-    // Blink
+    // Main loop
     for ( ;; ) {
 
         // Turn it on

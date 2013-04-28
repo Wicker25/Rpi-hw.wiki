@@ -49,11 +49,11 @@ Similarly, you can compile the library without *FreeType* or *GraphicsImage++* s
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
-Finally, compile the entire library using `make`:
+Finally, compile the entire library by running:
 ```text
 $ make
 ```
-You can also build the documentation of the library by running `doxygen`:
+You can also locally build the documentation of the library using `doxygen`:
 ```text
 $ make doc
 ```

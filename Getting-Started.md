@@ -1,1 +1,74 @@
 **[Home](Home) > [Getting Started](Getting Started)**
+
+## <a name="raspberry_pis_gpio_connector"/> Raspberry Pi's GPIO connector
+The GPIO pins available on the Raspberry Pi are the following:
+
+[![Raspberry Pi's GPIOs](http://www.hackyourmind.org/img/gpio_pins_preview.png)](http://www.hackyourmind.org/img/gpio_pins.png)
+
+You can find more information about Raspberry Pi's GPIO connector on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
+
+## <a name="hello_world"/> Hello world
+```cpp
+// Include the Rpi-hw header
+#include <rpi-hw.hpp>
+
+// Use Rpi-hw namespace
+using namespace rpihw;
+
+int
+main( int argc, char *args[] ) {
+
+    // GPIO controller interface
+    gpio io;
+
+    // Set the output pin to the led
+    io.setup( 11, gpio::OUTPUT );
+
+    // Blink
+    for ( ;; ) {
+
+        // Turn it on
+        io.write( 11, gpio::HIGH );
+
+        // Wait some time
+        time::usleep( 1000000 );
+
+        // Turn it off
+        io.write( 11, gpio::LOW );
+
+        // Wait some time
+        time::usleep( 1000000 );
+    }
+
+    return 0;
+}
+```
+## <a name="including_the_library_into_your_project"/> Including the library into your project
+
+```text
+$ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <BIN>
+```
+
+```cmake
+# CMake's configuration
+
+# Set the minimum required version of cmake for this project
+cmake_minimum_required( VERSION 2.6 )
+
+# Find Rpi-hw library on the operating system
+find_package( RpiHw )
+
+# Check if the library was found
+if ( RpiHw_FOUND )
+
+    # Set the path of the header files
+    include_directories( ${RpiHw_INCLUDE_DIRS} )
+
+    # Compile the project
+    add_executable( <BIN> ${CMAKE_SOURCE_DIR}/<SOURCE> )
+
+    # Link the library to the project
+    target_link_libraries( <BIN> ${RpiHw_LIBRARIES} )
+
+endif()
+```

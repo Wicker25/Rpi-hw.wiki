@@ -1,13 +1,17 @@
 **[Home](Home) > [Getting Started](Getting Started)**
 
-## <a name="raspberry_pis_gpio_connector"/> Raspberry Pi's GPIO connector
+- [Raspberry Pi's GPIO connector](#raspberry-pis-gpio-connector)
+- [Hello world](#hello-world)
+- [Including the library into your project](#including-the-library-into-your-project)
+
+## <a name="raspberry-pis-gpio-connector"/> Raspberry Pi's GPIO connector
 The GPIO pins available on the Raspberry Pi are the following:
 
 [![Raspberry Pi's GPIOs](http://www.hackyourmind.org/img/gpio_pins_preview.png)](http://www.hackyourmind.org/img/gpio_pins.png)
 
 You can find more information about Raspberry Pi's GPIO connector on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
-## <a name="hello_world"/> Hello world
+## <a name="hello-world"/> Hello world
 ```cpp
 // Include the Rpi-hw header
 #include <rpi-hw.hpp>
@@ -43,7 +47,7 @@ main( int argc, char *args[] ) {
     return 0;
 }
 ```
-## <a name="including_the_library_into_your_project"/> Including the library into your project
+## <a name="including-the-library-into-your-project"/> Including the library into your project
 
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <BIN>

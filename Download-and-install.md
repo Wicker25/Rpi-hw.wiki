@@ -41,7 +41,7 @@ Then, run `cmake` to generate the makefiles:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr
 ```
-It's possible to specify manually the Raspberry Pi Revision adding the directive `RPI_REVISION`. For example:
+If Raspberry Pi Revision was not automatically recognized, it's possible to specify manually it adding the directive `RPI_REVISION` to CMake arguments. For example:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```

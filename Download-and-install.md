@@ -1,0 +1,59 @@
+**[Home](Home) > [Download and install](Download and install)**
+
+- [Prerequisites](#prerequisites)
+- [Get the latest release](#get-the-latest-release)
+- [Building with CMake](#building-with-cmake)
+- [Installing the library](#installing-the-library)
+- [Building the examples](#building-the-examples)
+
+## <a name="prerequisites"/> Prerequisites
+To compile and install Rpi-hw library on your Raspberry Pi you need some dependencies:
+
+- **gcc** (or your favorite C++ compiler)
+- **cmake** (2.6 or higher)
+- **doxygen** (only if you want to build the documentation locally)
+
+On Raspbian (or Debian), you can install these at once using `apt`:
+```text
+$ sudo apt-get install g++ cmake doxygen
+```
+
+## <a name="get-the-latest-release"/> Get the latest release
+To get the latest source of Rpi-hw library, you can easily clone its git repository:
+```text
+$ git clone https://github.com/Wicker25/Rpi-hw
+```
+Otherwise, you can download it as a compressed archive and extract it with the following commands:
+```text
+$ wget https://github.com/Wicker25/Rpi-hw/archive/master.tar.gz -O rpi-hw.tar.gz
+$ tar -zxvf rpi-hw.tar.gz
+```
+
+## <a name="building-with-cmake"/> Building with CMake
+Once you have the source code and the dependencies, you can build the current version of Rpi-hw library. First of all, move into the source directory:
+```text
+$ cd Rpi-hw*
+```
+Then, compile the library using `cmake` and `make`:
+```text
+$ cmake . -DCMAKE_INSTALL_PREFIX=/usr
+$ make
+```
+You can also build the documentation of the library by running `doxygen`:
+```text
+$ make doc
+```
+## <a name="installing-the-library"/> Installing the library
+Now you can install the library on your system by running:
+```text
+$ sudo make install
+```
+If you're using a Debian-based system, including Raspbian, you should think about using `checkinstall` instead of `make install` to build and install a Debian package of the library.
+
+## <a name="building-the-examples"/> Building the examples
+The source of Rpi-hw library includes some examples that show how the library works. You can build all examples at once using the following commands:
+```text
+$ cd examples
+$ cmake .
+$ make
+```

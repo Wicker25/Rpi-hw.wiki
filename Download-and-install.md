@@ -12,10 +12,12 @@ To compile and install Rpi-hw library on your Raspberry Pi you need some depende
 - **gcc** (or your favorite C++ compiler)
 - **cmake** (2.6 or higher)
 - **doxygen** (only if you want to build the documentation locally)
+- **freetype6** (to support standard fonts, **optional**)
+- **graphicsmagick++** (to support Magick++ API, **optional**)
 
 On Raspbian (or Debian), you can install these at once using `apt`:
 ```text
-$ sudo apt-get install g++ cmake doxygen
+$ sudo apt-get install g++ cmake doxygen libfreetype6-dev libgraphicsmagick++1-dev
 ```
 
 ## <a name="get-the-latest-release"/> Get the latest release

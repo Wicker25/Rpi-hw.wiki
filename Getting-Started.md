@@ -37,13 +37,13 @@ main( int argc, char *args[] ) {
         io.write( 11, gpio::HIGH );
 
         // Wait some time
-        time::usleep( 1000000 );
+        time::sleep(1);
 
         // Turn it off
         io.write( 11, gpio::LOW );
 
         // Wait some time
-        time::usleep( 1000000 );
+        time::sleep(1);
     }
 
     return 0;

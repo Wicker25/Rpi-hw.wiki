@@ -75,10 +75,11 @@ if ( RpiHw_FOUND )
     include_directories( ${RpiHw_INCLUDE_DIRS} )
 
     # Compile the project
-    add_executable( <BIN> ${CMAKE_SOURCE_DIR}/<SOURCE> )
+    add_executable( <TARGET> ${CMAKE_SOURCE_DIR}/<SOURCE> )
 
     # Link the library to the project
-    target_link_libraries( <BIN> ${RpiHw_LIBRARIES} )
+    target_link_libraries( <TARGET> ${RpiHw_LIBRARIES} )
 
 endif()
 ```
+Also in this case, you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build. 

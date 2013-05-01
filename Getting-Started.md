@@ -14,7 +14,7 @@ The GPIO pins available on the Raspberry Pi are the following:
 You can find more information about Raspberry Pi's GPIO connector on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creating-your-first-program"/> Creating your first program
-The below program is an "Hello world" example, a simple software to blink a LED. It controls the LED through the GPIO #11 using the class `rpihw::gpio`, the simplest interface to the GPIO connector.
+The below program is an "Hello world" example: a simple software to blink a LED. It controls the LED through the GPIO #11 using the class `rpihw::gpio`, the simplest interface to the GPIO connector.
 ```cpp
 // Include the Rpi-hw header
 #include <rpi-hw.hpp>

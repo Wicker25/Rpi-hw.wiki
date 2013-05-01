@@ -57,7 +57,7 @@ $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 Obviously you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build.
 
 ## <a name="building-your-rpi-hw-project-with-cmake"/> Building your Rpi-hw project with CMake
-A best approach to building large projects is using [CMake](http://www.cmake.org/). For this reason, Rpi-hw library provides its own CMake module to include the library into your project. Here an example of `CMakeLists.txt`:
+A best approach to building large projects is using [CMake](http://www.cmake.org/). For this reason, Rpi-hw library provides its own CMake module to include the library into your project. Here's an example of `CMakeLists.txt`:
 
 ```cmake
 # CMake's configuration

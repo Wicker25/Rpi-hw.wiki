@@ -3,7 +3,7 @@
 (Work in progress..)
 
 - [Raspberry Pi's GPIO connector](#raspberry-pis-gpio-connector)
-- [Hello world](#hello-world)
+- [Creating your first program](#creating-your-first-program)
 - [Including the library into your project](#including-the-library-into-your-project)
 
 ## <a name="raspberry-pis-gpio-connector"/> Raspberry Pi's GPIO connector
@@ -13,7 +13,8 @@ The GPIO pins available on the Raspberry Pi are the following:
 
 You can find more information about Raspberry Pi's GPIO connector on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
-## <a name="hello-world"/> Hello world
+## <a name="creating-your-first-program"/> Creating your first program
+The below program is an "Hello world" example, a simple software to blink a LED. It controls the LED through the GPIO #11 using the class `rpihw::gpio`, the simplest interface to the GPIO connector.
 ```cpp
 // Include the Rpi-hw header
 #include <rpi-hw.hpp>

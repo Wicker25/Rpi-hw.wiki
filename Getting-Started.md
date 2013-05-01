@@ -54,7 +54,7 @@ To compile this example or any other programs, simply run the following command:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
-Be sure to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build.
+Obviously you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build.
 
 ## <a name="including-the-library-into-your-project"/> Including the library into your project
 

@@ -4,7 +4,7 @@
 
 - [Raspberry Pi's GPIO connector](#raspberry-pis-gpio-connector)
 - [Creating your first program](#creating-your-first-program)
-- [Including the library into your project](#including-the-library-into-your-project)
+- [Building your Rpi-hw project with CMake](#building-your-rpi-hw-project-with-cmake)
 
 ## <a name="raspberry-pis-gpio-connector"/> Raspberry Pi's GPIO connector
 The GPIO pins available on the Raspberry Pi are the following:
@@ -50,14 +50,14 @@ main( int argc, char *args[] ) {
     return 0;
 }
 ```
-To compile this example or any other programs, simply run the following command:
+To compile this example (or any other programs), simply run the following command:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
 Obviously you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build.
 
-## <a name="including-the-library-into-your-project"/> Including the library into your project
-
+## <a name="building-your-rpi-hw-project-with-cmake"/> Building your Rpi-hw project with CMake
+A best approach to building large projects is using [CMake](http://www.cmake.org/). For this reason, Rpi-hw library provides its own module to include the library into your CMake project. Here an example of `CMakeLists.txt`:
 
 ```cmake
 # CMake's configuration

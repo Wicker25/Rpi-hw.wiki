@@ -16,8 +16,10 @@ You can find more information about Raspberry Pi's GPIO connector on wiki at [ht
 ## <a name="creating-your-first-program"/> Creating your first program
 The below program is an "Hello world" example: a simple software to blink a LED. It controls the LED through the GPIO #11 using the class `rpihw::gpio`, the simplest interface to the GPIO connector.
 ```cpp
-// Include the Rpi-hw header
+// Include some header files
 #include <rpi-hw.hpp>
+#include <rpi-hw/time.hpp>
+#include <rpi-hw/gpio.hpp>
 
 // Use Rpi-hw namespace
 using namespace rpihw;

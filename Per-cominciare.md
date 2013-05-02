@@ -7,7 +7,7 @@
 - [Costruire il tuo progetto Rpi-hw con CMake](#costruire-il-tuo-progetto-rpi-hw-con-cmake)
 
 ## <a name="il-connettore-gpio-della-raspberry-pi"/> Il connettore GPIO della Raspberry Pi
-I pin GPIO disponibili sulla Raspberry Pi sono i seguenti:
+I GPIO disponibili sulla Raspberry Pi sono i seguenti:
 
 [![Raspberry Pi's GPIOs](http://www.hackyourmind.org/img/gpio_pins_preview.png)](http://www.hackyourmind.org/img/gpio_pins.png)
 

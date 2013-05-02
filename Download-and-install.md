@@ -1,4 +1,4 @@
-**[Home](Home) > [Download and install](Download and install)**
+**[Home](Home) > [Download and install](Download and install)** [(Italiano)](Scaricare ed installare la libreria)
 
 - [Prerequisites](#prerequisites)
 - [Get the latest release](#get-the-latest-release)

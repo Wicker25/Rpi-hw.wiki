@@ -22,7 +22,7 @@ io.setup( 11, gpio::OUTPUT );
 io.setup( 9, gpio::INPUT );
 ```
 
-## <a name="set-the-state-of-a-ouput-pin"/> Set the state of a ouput pin
+## <a name="set-the-state-of-an-ouput-pin"/> Set the state of an ouput pin
 You can change the logic state of a output pin with the method [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). It, in addition to the number of GPIO, takes an boolean parameter representing the new logic state.
 ```cpp
 // Set the GPIO #11 to the high level

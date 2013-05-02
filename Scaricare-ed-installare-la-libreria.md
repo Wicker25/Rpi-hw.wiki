@@ -16,7 +16,7 @@ Per compilare ed installare la libreria Rpi-hw sulla tua Raspberry Pi avrai biso
 - **FreeType 2** - per usare i font standard (opzionale)
 - **GraphicsMagick++** - per gestire diversi formati di immagine (opzionale)
 
-Su Raspbian (o Debian) puoi utilizzare `apt` per installare tutte le dipendenze in una sola volta:
+Su Raspbian (o Debian) puoi utilizzare `apt` per installare tutte le dipendenze in una volta sola:
 ```text
 $ sudo apt-get install g++ cmake doxygen libfreetype6-dev libgraphicsmagick++1-dev
 ```

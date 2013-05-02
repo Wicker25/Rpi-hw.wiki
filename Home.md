@@ -1,4 +1,4 @@
-Welcome to the Rpi-hw wiki! - <span style="margin-left: 3em;"> [(Italiano)](wiki/Home - Italiano)</span>
+Welcome to the Rpi-hw wiki! - [(Italiano)](Home - Italiano)
 
 - [Download and install](wiki/Download and install)
 - [Getting Started](wiki/Getting Started)

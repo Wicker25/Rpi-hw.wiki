@@ -1,4 +1,4 @@
-**[Home](Home IT) > [Documentazione](Documentazione)** [English](Documentation)
+**[Home](Home IT) > [Documentazione](Documentazione)** [(English)](Documentation)
 
 - [L'interfaccia al controller GPIO](L'interfaccia al controller GPIO)
 - [Le interfacce generiche](Le interfacce)

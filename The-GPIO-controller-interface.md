@@ -1,1 +1,41 @@
-**[Home](Home) > [Documentation](Documentation) > [L'interfaccia del controller GPIO](L'interfaccia del controller GPIO)** [(English)](The GPIO controller interface)
+**[Home](Home) > [Documentation](Documentation) > [The GPIO controller interface](The GPIO controller interface)** [(English)](L'interfaccia del controller GPIO)
+
+The simplest interface to the GPIO connector is the class [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm). It is a structure that accurately reproduces the connector behavior, without any kind of abstraction. Once instantiated, you have several methods to management the GPIOs of your Raspberri Pi.
+
+Among the main methods are: [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) e [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98).
+
+The method [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm) allows you to set the work mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new work mode to be set.
+```cpp
+// Use the Rpi-hw namespace
+using namespace rpihw;
+
+// Instantiate the GPIO controller interface 
+gpio io;
+
+// Set the GPIO #11 as output pin
+io.setup( 11, gpio::OUTPUT );
+
+// Set the GPIO #9 as input pin
+io.setup( 9, gpio::INPUT );
+```
+
+You can change the logic state of a output pin with the method [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). It, addition to the number of GPIO, takes an boolean parameter representing the new logic state.
+```cpp
+// Set the GPIO #11 to the high level
+io.write( 11, gpio::HIGH );
+
+// Set the GPIO #11 to the low level
+io.write( 11, gpio::LOW );
+
+// Set the GPIO #11 to the high level
+io.write( 11, 1 );
+
+// Set the GPIO #11 to the low level
+io.write( 11, 0 );
+```
+
+With the method [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98) you can read the logic state of a input pin.
+```cpp
+// Read the logic state of the GPIO #9
+bool state = io.setup( 9, gpio::OUTPUT );
+```

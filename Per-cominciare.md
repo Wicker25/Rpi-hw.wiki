@@ -52,7 +52,7 @@ main( int argc, char *args[] ) {
     return 0;
 }
 ```
-Per compilare questo esempio (o qualsiasi altro programma), eseguiamo semplicemente:
+Per compilare questo esempio (o qualsiasi altro programma che usa la libreria), eseguiamo semplicemente:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```

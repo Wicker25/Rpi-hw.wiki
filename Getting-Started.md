@@ -56,8 +56,7 @@ $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
 Obviously you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build.
 
-Now, you can run the created executable, 
-A questo punto puoi eseguire il programma appena compilato, making sure that it has permissions to access `/dev/mem`:
+Now, you can run the created executable, making sure that it has permissions to access `/dev/mem`:
 ```text
 $ sudo ./example
 ```

@@ -4,5 +4,3 @@ Benvenuto nel wiki di Rpi-hw! - [(English)](Home)
 - [Per cominciare](Per cominciare)
 - [Documentazione](Documentazione)
 - [Manuale di riferimento](http://www.rpihw.hackyourmind.org/)
-
-(Lavori in corso...)

@@ -1,4 +1,4 @@
-**[Home](Home IT) > [Scaricare ed installare la libreria](Scaricare ed installare la libreria)**
+**[Home](Home IT) > [Scaricare ed installare la libreria](Scaricare ed installare la libreria)** [(English)](Download and install)
 
 - [Prerequisiti](#prerequisiti)
 - [Ottenere l'ultimo rilascio](#ottenere-l-ultimo-rilascio)

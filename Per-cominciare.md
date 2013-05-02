@@ -12,7 +12,7 @@ I GPIO disponibili sulla Raspberry Pi sono i seguenti:
 Puoi trovare maggiori informazioni sul connettore GPIO della Raspberry Pi sul wiki a [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creare-il-tuo-primo-programma"/> Creare il tuo primo programma
-Il codice sottostante è un esempio di "Hello world": un semplice programma per far lampeggiare un LED. Questo controlla il LED attraverso il GPIO #11 usando la classe `rpihw::gpio`, la più semplice interfaccia al connettore GPIO.
+Il codice sottostante è un esempio di "Hello world": un semplice programma per far lampeggiare un LED. Questo controlla il LED attraverso il GPIO #11 usando la classe [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), la più semplice interfaccia al connettore GPIO.
 ```cpp
 // Includo alcuni header 
 #include <rpi-hw.hpp>

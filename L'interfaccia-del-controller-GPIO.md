@@ -37,5 +37,5 @@ io.write( 11, 0 );
 Con il metodo [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98), invece, puoi leggere lo stato logico di un GPIO di ingresso.
 ```cpp
 // Leggo lo stato del GPIO #9
-bool state = io.setup( 11, gpio::OUTPUT );
+bool state = io.setup( 9, gpio::OUTPUT );
 ```

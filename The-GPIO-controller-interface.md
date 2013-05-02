@@ -37,5 +37,5 @@ io.write( 11, 0 );
 With the method [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98) you can read the logic state of a input pin.
 ```cpp
 // Read the logic state of the GPIO #9
-bool state = io.setup( 9, gpio::OUTPUT );
+bool state = io.read(9);
 ```

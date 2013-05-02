@@ -59,7 +59,7 @@ Obviously you have to replace `<SOURCE>` and `<TARGET>` with the path to the sou
 Now, you can run the created executable, 
 A questo punto puoi eseguire il programma appena compilato, making sure that it has permissions to access `/dev/mem`:
 ```text
-$ sudo ./esempio
+$ sudo ./example
 ```
 
 ## <a name="building-your-rpi-hw-project-with-cmake"/> Building your Rpi-hw project with CMake

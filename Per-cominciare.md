@@ -56,7 +56,7 @@ $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
 Ovviamente è necessario rimpiazzare `<SOURCE>` e `<TARGET>` con il percorso al file sorgente ed il nome dell'eseguibile che si vuole costruire.
 
-A questo punto puoi eseguire il programma appena compilato, assicurandoti che esso abbia i permessi per accedere a `/dev/mem`:
+A questo punto puoi lanciare l'eseguibile appena creato, assicurandoti che esso abbia i permessi per accedere a `/dev/mem`:
 ```text
 $ sudo ./esempio
 ```

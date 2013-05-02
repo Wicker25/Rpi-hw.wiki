@@ -1,8 +1,8 @@
-Welcome to the Rpi-hw wiki! - [(Italiano)](Home - Italiano)
+Welcome to the Rpi-hw wiki! - [(Italiano)](Home IT)
 
-- [Download and install](wiki/Download and install)
-- [Getting Started](wiki/Getting Started)
-- [Documentation](wiki/Documentation)
+- [Download and install](Download and install)
+- [Getting Started](Getting Started)
+- [Documentation](Documentation)
 - [Reference manual](http://www.rpihw.hackyourmind.org/)
 
 (Work in progress..)

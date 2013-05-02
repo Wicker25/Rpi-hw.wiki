@@ -1,7 +1,5 @@
 **[Home](Home) > [Getting Started](Getting Started)**
 
-(Work in progress..)
-
 - [Raspberry Pi's GPIO connector](#raspberry-pis-gpio-connector)
 - [Creating your first program](#creating-your-first-program)
 - [Building your Rpi-hw project with CMake](#building-your-rpi-hw-project-with-cmake)

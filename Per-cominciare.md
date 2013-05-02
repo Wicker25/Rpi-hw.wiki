@@ -50,11 +50,16 @@ main( int argc, char *args[] ) {
     return 0;
 }
 ```
-Per compilare questo esempio (o qualsiasi altro programma che utilizza la libreria), eseguiamo semplicemente:
+Per compilare questo esempio (o qualsiasi altro programma che utilizza la libreria), esegui semplicemente:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
 Ovviamente è necessario rimpiazzare `<SOURCE>` e `<TARGET>` con il percorso al file sorgente ed il nome dell'eseguibile che si vuole costruire.
+
+A questo punto puoi eseguire il programma appena compilato, assicurandoti che esso abbia i permessi per accedere a `/dev/mem`:
+```text
+$ sudo ./esempio
+```
 
 ## <a name="costruire-il-tuo-progetto-rpi-hw-con-cmake"/> Costruire il tuo progetto Rpi-hw con CMake
 Un migliore strategia per costruire grossi progetti è quella che prevede l'utilizzo di [CMake](http://www.cmake.org/). Per questo motivo, Rpi-hw fornisce un proprio modulo CMake per includere la libreria all'interno del tuo progetto. Ecco un esempio di `CMakeLists.txt`:

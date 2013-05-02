@@ -1,4 +1,4 @@
-Benvenuto nel wiki di Rpi-hw! [(Italiano)](wiki/Home)
+Benvenuto nel wiki di Rpi-hw! - [(English)](wiki/Home)
 
 - [Scaricare ed installare la libreria](wiki/Download and install)
 - [Per cominciare](wiki/Per cominciare)

@@ -1,4 +1,4 @@
-**[Home](Home IT) > [Per cominciare](Per cominciare)**
+**[Home](Home IT) > [Per cominciare](Per cominciare)** [(English)](Getting Started)
 
 - [Il connettore GPIO della Raspberry Pi](#il-connettore-gpio-della-raspberry-pi)
 - [Creare il tuo primo programma](#creare-il-tuo-primo-programma)

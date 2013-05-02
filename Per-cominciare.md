@@ -14,52 +14,52 @@ I GPIO disponibili sulla Raspberry Pi sono i seguenti:
 Puoi trovare maggiori informazioni sul connettore GPIO della Raspberry Pi sul wiki a [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creare-il-tuo-primo-programma"/> Creare il tuo primo programma
-Il programma seguente è un esempio di "Hello world": un semplice programma per far lampeggiare un LED. Quest'ultimo controlla il LED attraverso il GPIO #11 usando la classe `rpihw::gpio`, la più semplice interfaccia al connettore GPIO.
+Il codice sottostante è un esempio di "Hello world": un semplice programma per far lampeggiare un LED. Questo controlla il LED attraverso il GPIO #11 usando la classe `rpihw::gpio`, la più semplice interfaccia al connettore GPIO.
 ```cpp
-// Include some header files
+// Includo alcuni header 
 #include <rpi-hw.hpp>
 #include <rpi-hw/time.hpp>
 #include <rpi-hw/gpio.hpp>
 
-// Use Rpi-hw namespace
+// Uso il namespace di Rpi-hw
 using namespace rpihw;
 
 int
 main( int argc, char *args[] ) {
 
-    // GPIO controller interface
+    // Interfaccia del controller GPIO
     gpio io;
 
-    // Set the output pin to the led
+    // Imposto il GPIO di uscita diretto al LED
     io.setup( 11, gpio::OUTPUT );
 
-    // Main loop
+    // Ciclo principale
     for ( ;; ) {
 
-        // Turn it on
+        // Lo accendo
         io.write( 11, gpio::HIGH );
 
-        // Wait some time
+        // Aspetto un po' di tempo
         time::sleep(1);
 
-        // Turn it off
+        // Lo spengo
         io.write( 11, gpio::LOW );
 
-        // Wait some time
+        // Aspetto un po' di tempo
         time::sleep(1);
     }
 
     return 0;
 }
 ```
-Per compilare questo esempio (o qualsiasi altro programma che usa la libreria), eseguiamo semplicemente:
+Per compilare questo esempio (o qualsiasi altro programma che utilizza la libreria), eseguiamo semplicemente:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
-Ovviamente è necessario rimpiazzare `<SOURCE>` e `<TARGET>` con il percorso al file sorgente e il nome dell'eseguibile che vuoi costruire.
+Ovviamente è necessario rimpiazzare `<SOURCE>` e `<TARGET>` con il percorso al file sorgente ed il nome dell'eseguibile che si vuole costruire.
 
 ## <a name="costruire-il-tuo-progetto-rpi-hw-con-cmake"/> Costruire il tuo progetto Rpi-hw con CMake
-Un approccio migliore per gestire grossi progetti è usare [CMake](http://www.cmake.org/). Per questo motivo, la libreria Rpi-hw fornisce il proprio modulo CMake per includere le librerie nel tuo progetto. Ecco un esempio di `CMakeLists.txt`:
+Un migliore strategia per costruire grossi progetti è quella che prevede l'utilizzo di [CMake](http://www.cmake.org/). Per questo motivo, Rpi-hw fornisce un proprio modulo CMake per includere la libreria all'interno del tuo progetto. Ecco un esempio di `CMakeLists.txt`:
 
 ```cmake
 # Configurazione di CMake
@@ -73,7 +73,7 @@ find_package( RpiHw )
 # Controllo se la libreria è stata trovata
 if ( RpiHw_FOUND )
 
-    # Imposto il percorso ai file headers
+    # Imposto il percorso ai file header
     include_directories( ${RpiHw_INCLUDE_DIRS} )
 
     # Compilo il progetto
@@ -84,4 +84,4 @@ if ( RpiHw_FOUND )
 
 endif()
 ```
-Anche in questo caso, è necessario sostituire `<SOURCE>` e `<TARGET>` con il percorso al file sorgente e il nome dell'eseguibile che si vuole costruire.
+Anche in questo caso, è necessario sostituire `<SOURCE>` e `<TARGET>` con il percorso al file sorgente ed il nome dell'eseguibile che si vuole costruire.

@@ -52,7 +52,7 @@ main( int argc, char *args[] ) {
     return 0;
 }
 ```
-To compile this example (or any other programs), simply run the following command:
+To compile this example (or any other programs using the library), simply run the following command:
 ```text
 $ g++ `pkg-config --libs --cflags rpi-hw` <SOURCE> -o <TARGET>
 ```
@@ -73,7 +73,7 @@ find_package( RpiHw )
 # Check if the library was found
 if ( RpiHw_FOUND )
 
-    # Set the path of the header files
+    # Set the path to the header files
     include_directories( ${RpiHw_INCLUDE_DIRS} )
 
     # Compile the project

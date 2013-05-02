@@ -1,4 +1,4 @@
-Welcome to the Rpi-hw wiki! - [(Italiano)](Home IT)
+Welcome to the Rpi-hw wiki! - [(Italiano)](wiki/Home IT)
 
 - [Download and install](wiki/Download and install)
 - [Getting Started](wiki/Getting Started)

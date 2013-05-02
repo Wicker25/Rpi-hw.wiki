@@ -16,13 +16,13 @@ To compile and install Rpi-hw library on your Raspberry Pi you need some depende
 - **FreeType 2** - to support standard fonts (optional)
 - **GraphicsMagick++** - to handle several image formats (optional)
 
-On Raspbian (or Debian), you can install these at once using `apt`:
+On Raspbian (or Debian), you can use `apt` to install these at once:
 ```text
 $ sudo apt-get install g++ cmake doxygen libfreetype6-dev libgraphicsmagick++1-dev
 ```
 
 ## <a name="get-the-latest-release"/> Get the latest release
-To get the latest source of Rpi-hw library, you can easily clone its git repository:
+To get the latest source of Rpi-hw library, you can easily clone its git repository by running:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
@@ -33,7 +33,7 @@ $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="building-with-cmake"/> Building with CMake
-Once you have the source code and the dependencies, you can build the current version of Rpi-hw library. First of all, move into the source directory:
+Once you have the source code and its dependencies, you can proceed to building it. First of all, move into the source directory:
 ```text
 $ cd Rpi-hw*
 ```
@@ -53,7 +53,7 @@ Finally, compile the entire library by running:
 ```text
 $ make
 ```
-You can also locally build the documentation of the library using `doxygen`:
+You can also build a copy of the documentation using `doxygen`, with the command:
 ```text
 $ make doc
 ```
@@ -62,10 +62,10 @@ Now you can install the library on your system by running:
 ```text
 $ sudo make install
 ```
-If you're using a Debian-based system, including Raspbian, you should think about using `checkinstall` instead of `make install` to build and install a Debian package of the library.
+If you're using a Debian-based system, including Raspbian, you should think about using `checkinstall` instead of `make install` to build and install a new Debian package of the library.
 
 ## <a name="building-the-examples"/> Building the examples
-The source of Rpi-hw library includes some examples that show how the library works. You can build all examples at once using the following commands:
+The source of Rpi-hw includes some examples that show how the library works. You can build all examples at once using the following commands:
 ```text
 $ cd examples
 $ cmake .

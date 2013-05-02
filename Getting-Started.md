@@ -64,7 +64,7 @@ A best approach to building large projects is using [CMake](http://www.cmake.org
 ```cmake
 # CMake's configuration
 
-# Set the minimum required version of cmake for this project
+# Set the minimum required version of CMake for this project
 cmake_minimum_required( VERSION 2.6 )
 
 # Find Rpi-hw library on the operating system

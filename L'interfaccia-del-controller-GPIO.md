@@ -19,7 +19,7 @@ io.setup( 11, gpio::OUTPUT );
 io.setup( 9, gpio::INPUT );
 ```
 
-Puoi modificare lo stato logico di un pin di uscita usando il metodo [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). Quest'ultimo, oltre al numero del GPIO, richiede come un parametro booleano che rappresenta il nuovo stato logico.
+Puoi modificare lo stato logico di un pin di uscita usando il metodo [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). Quest'ultimo, oltre al numero del GPIO, richiede un parametro booleano che rappresenta il nuovo stato logico.
 ```cpp
 // Imposto l'uscita del GPIO #11 al livello alto
 io.write( 11, gpio::HIGH );

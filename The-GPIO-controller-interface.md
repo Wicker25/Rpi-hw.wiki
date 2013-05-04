@@ -5,6 +5,7 @@ The simplest interface to the GPIO connector is the class [**rpihw::gpio**](http
 - [Set the mode of a GPIO](#set-the-mode-of-a-gpio)
 - [Set the state of an ouput pin](#set-the-state-of-an-ouput-pin)
 - [Read the state of an input pin](#read-the-state-of-an-input-pin)
+- [Enable pull-up/down resistor of a input pin](#enable-pull-up-down-resistor-of-a-input-pin)
 
 ## <a name="set-the-mode-of-a-gpio"/> Set the mode of a GPIO
 The method [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm) allows you to set the work mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new work mode to be set.
@@ -43,4 +44,17 @@ With the method [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.
 ```cpp
 // Read the logic state of the GPIO #9
 bool state = io.read(9);
+```
+
+## <a name="enable-pull-up-down-resistor-of-a-input-pin"/> Enable pull-up/down resistor of a input pin
+Raspberry Pi's GPIOs have internal pull-up or pull-down resistors used to ensure the logic level of an input pin correctly in case of open circuit or high-impedance. You can enable one of these resistors on an input pin using the method [**setPullUpDown**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a31c618f871d09036791f2bebe34940e8).
+```cpp
+// Uso la resistenza di pull-up sul GPIO #9
+io.setPullUpDown( 9, gpio::PULL_UP );
+
+// Uso la resistenza di pull-down sul GPIO #9
+io.setPullUpDown( 9, gpio::PULL_DOWN );
+
+// Disabilito le resistenze di pull-up/down sul GPIO #9
+io.setPullUpDown( 9, gpio::PUD_OFF );
 ```

@@ -47,7 +47,7 @@ bool state = io.read(9);
 ```
 
 ## <a name="enable-pull-up-down-resistor-of-a-input-pin"/> Enable pull-up/down resistor of a input pin
-Raspberry Pi's GPIOs have internal pull-up or pull-down resistor used to ensure the logic level of an input pin correctly in case of open circuit or high-impedance. You can enable this resistor on an input pin using the method [**setPullUpDown**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a31c618f871d09036791f2bebe34940e8).
+Raspberry Pi's GPIOs have internal pull-up or pull-down resistor used to ensure the logic level of an input pin in case of open circuit or high-impedance. You can enable this resistor on an input pin using the method [**setPullUpDown**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a31c618f871d09036791f2bebe34940e8).
 ```cpp
 // Uso la resistenza di pull-up sul GPIO #9
 io.setPullUpDown( 9, gpio::PULL_UP );

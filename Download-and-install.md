@@ -33,15 +33,15 @@ $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="building-with-cmake"/> Building with CMake
-Once you have the source code and its dependencies, you can proceed to building it. First of all, move into the source directory:
+Once you have the source code and its dependencies, you can proceed to building it. First, move into the source directory:
 ```text
 $ cd Rpi-hw*
 ```
-Then, run `cmake` to generate the makefiles:
+Then, lunch `cmake` to generate the makefiles:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr
 ```
-If Raspberry Pi Revision was not automatically recognized, you can specify manually it adding the directive `RPI_REVISION` to CMake arguments. For example:
+If Raspberry Pi revision number was not automatically recognized, you can manually specify it adding the directive `RPI_REVISION` to CMake arguments. For example:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
@@ -53,7 +53,7 @@ Finally, compile the entire library by running:
 ```text
 $ make
 ```
-You can also build a copy of the documentation using `doxygen`, with the command:
+You can also build a copy of the documentation through `doxygen` using the command:
 ```text
 $ make doc
 ```

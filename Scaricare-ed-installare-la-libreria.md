@@ -22,7 +22,7 @@ $ sudo apt-get install g++ cmake doxygen libfreetype6-dev libgraphicsmagick++1-d
 ```
 
 ## <a name="ottenere-l-ultimo-rilascio"/> Ottenere l'ultimo rilascio
-Per ottenere gli ultimi sorgenti della libreria, puoi semplicemente clonare il suo repository git, eseguendo un:
+Per ottenere gli ultimi sorgenti della libreria, puoi semplicemente clonare il suo repository git eseguendo un:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
@@ -33,7 +33,7 @@ $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="compilare-la-libreria-con-cmake"/> Compilare la libreria con CMake
-Una volta scaricati il codice sorgente della libreria e le sue dipendenze, è possibile procedere con la compilazione. Per prima cosa, spostati all'interno della cartella che contiene i sorgenti:
+Una volta scaricati il codice sorgente della libreria e le sue dipendenze è possibile procedere con la compilazione. Per prima cosa, spostati all'interno della cartella che contiene i sorgenti:
 ```text
 $ cd Rpi-hw*
 ```
@@ -45,7 +45,7 @@ Se il numero di revisione della Raspberry Pi non viene automaticamente riconosci
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
-In modo simile, puoi decidere di compilare la libreria senza il supporto di *FreeType* o *GraphicsImage++*, attraverso le direttive `USE_FREETYPE` e `USE_MAGICK`. Ad esempio:
+In modo simile, puoi decidere di compilare la libreria senza il supporto di *FreeType* o *GraphicsImage++*, attraverso le direttive `USE_FREETYPE` e `USE_MAGICK`. Per esempio:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
@@ -53,7 +53,7 @@ Adesso puoi compilare l'intera libreria lanciando:
 ```text
 $ make
 ```
-Puoi inoltre generare una copia della documentazione utilizzando `doxygen`, con il comando:
+Puoi inoltre generare una copia della documentazione attraverso `doxygen`, con il comando:
 ```text
 $ make doc
 ```

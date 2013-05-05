@@ -5,11 +5,12 @@
 - [Building your Rpi-hw project with CMake](#building-your-rpi-hw-project-with-cmake)
 
 ## <a name="raspberry-pis-gpio-connector"/> Raspberry Pi's GPIO connector
-The GPIO pins available on the Raspberry Pi are the following:
+Il connettore GPIO della Raspberry Pi offre ben 17 pin di I/O: 
+The Raspberry Pi's GPIO connector provides 17 I/O pins:
 
 [![Raspberry Pi's GPIOs](http://www.hackyourmind.org/img/gpio_pins_preview.png)](http://www.hackyourmind.org/img/gpio_pins.png)
 
-You can find more information about Raspberry Pi's GPIO connector on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
+You can find more information about Raspberry Pi's hardware on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creating-your-first-program"/> Creating your first program
 The below program is an "Hello world" example: a simple software to blink a LED. It controls the LED through the GPIO #11 using the class [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), the simplest interface to the GPIO connector.
@@ -87,4 +88,4 @@ if ( RpiHw_FOUND )
 
 endif()
 ```
-Also in this case, you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build. 
+Also in this case you have to replace `<SOURCE>` and `<TARGET>` with the path to the source file and the name of the executable you want to build. 

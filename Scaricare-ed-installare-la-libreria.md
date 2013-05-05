@@ -53,7 +53,7 @@ Adesso puoi compilare l'intera libreria lanciando:
 ```text
 $ make
 ```
-Puoi inoltre generare una copia della documentazione attraverso `doxygen`, con il comando:
+Puoi inoltre generare una copia della documentazione attraverso `doxygen` con il comando:
 ```text
 $ make doc
 ```

@@ -8,7 +8,7 @@ The simplest interface to the GPIO connector is the class [**rpihw::gpio**](http
 - [Enable pull-up/down resistor of a input pin](#enable-pull-up-down-resistor-of-a-input-pin)
 
 ## <a name="set-the-mode-of-a-gpio"/> Set the mode of a GPIO
-The method [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm) allows you to set the work mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new work mode to be set.
+The method [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) allows you to set the work mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new work mode to be set.
 ```cpp
 // Use the Rpi-hw namespace
 using namespace rpihw;
@@ -24,7 +24,7 @@ io.setup( 9, gpio::INPUT );
 ```
 
 ## <a name="set-the-state-of-an-ouput-pin"/> Set the state of an ouput pin
-You can change the logic state of a output pin with the method [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). It, in addition to the number of GPIO, takes an boolean parameter representing the new logic state.
+You can change the logic state of a output pin with the method [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98). It, in addition to the number of GPIO, takes an boolean parameter representing the new logic state.
 ```cpp
 // Set the GPIO #11 to the high level
 io.write( 11, gpio::HIGH );
@@ -40,7 +40,7 @@ io.write( 11, 0 );
 ```
 
 ## <a name="read-the-state-of-an-input-pin"/> Read the state of an input pin
-With the method [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98) you can read the logic state of an input pin.
+With the method [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a63e5e328af13db74a9205f64c9c94d51) you can read the logic state of an input pin.
 ```cpp
 // Read the logic state of the GPIO #9
 bool state = io.read(9);

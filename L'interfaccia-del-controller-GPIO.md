@@ -8,7 +8,7 @@ L'interfaccia più semplice al connettore GPIO è rappresentata dalla classe [**
 - [Abilitare la resistenza pull-up/down di un pin di ingresso](#abilitare-la-resistenza-pull-up-down-di-un-pin-di-ingresso)
 
 ## <a name="impostare-la-modalita-di-un-gpio"/> Impostare la modalità di un GPIO
-Il metodo [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm) permette di impostare la modalità di lavoro di un GPIO, ossia di decidere se quest'ultimo dovrà essere utilizzato come pin di ingresso o di uscita. I parametri richiesti sono il numero associato al GPIO e la nuova modalità di lavoro che gli si vuole assegnare.
+Il metodo [**setup**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) permette di impostare la modalità di lavoro di un GPIO, ossia di decidere se quest'ultimo dovrà essere utilizzato come pin di ingresso o di uscita. I parametri richiesti sono il numero associato al GPIO e la nuova modalità di lavoro che gli si vuole assegnare.
 ```cpp
 // Uso il namespace di Rpi-hw
 using namespace rpihw;
@@ -24,7 +24,7 @@ io.setup( 9, gpio::INPUT );
 ```
 
 ## <a name="impostare-lo-stato-di-un-pin-di-uscita"/> Impostare lo stato di un pin di uscita
-Puoi modificare lo stato logico di un pin di uscita usando il metodo [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5). Quest'ultimo, oltre al numero del GPIO, richiede un parametro booleano che rappresenta il nuovo stato logico.
+Puoi modificare lo stato logico di un pin di uscita usando il metodo [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98). Quest'ultimo, oltre al numero del GPIO, richiede un parametro booleano che rappresenta il nuovo stato logico.
 ```cpp
 // Imposto l'uscita del GPIO #11 al livello alto
 io.write( 11, gpio::HIGH );
@@ -40,7 +40,7 @@ io.write( 11, 0 );
 ```
 
 ## <a name="leggere-lo-stato-di-un-pin-di-ingresso"/> Leggere lo stato di un pin di ingresso
-Con il metodo [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98), invece, puoi leggere lo stato logico di un pin di ingresso.
+Con il metodo [**read**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm#a63e5e328af13db74a9205f64c9c94d51), invece, puoi leggere lo stato logico di un pin di ingresso.
 ```cpp
 // Leggo lo stato del GPIO #9
 bool state = io.read(9);

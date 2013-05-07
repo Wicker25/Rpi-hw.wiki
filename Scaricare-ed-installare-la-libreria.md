@@ -12,7 +12,6 @@ Per compilare ed installare la libreria Rpi-hw sulla tua Raspberry Pi avrai biso
 - **gcc** (o il tuo compilatore C++ preferito)
 - **cmake** (2.6 o superiore)
 - **doxygen** (solo se hai intenzione di generare una copia locale della documentazione)
-- **UTF8-CPP** - per poter utilizzare stringhe in codifica UTF-8 (inclusa all'interno della libreria)
 - **FreeType 2** - per usare i font standard (opzionale)
 - **GraphicsMagick++** - per gestire diversi formati di immagine (opzionale)
 

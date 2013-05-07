@@ -11,7 +11,7 @@ using namespace rpihw;
 // Creo un'interfaccia di uscita che usa i GPIO #14, #15, #18 e #25
 iface::output out( { 14, 15, 18, 25 } );
 ```
-Una volta istanziata, puoi scrivere sull'intera interfaccia o su un suo singolo bit attraverso la funzione [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1iface_1_1output.htm#a7c6dd12ef88398fc92d8c398a11ff356) ([2](http://www.rpihw.hackyourmind.org/classrpihw_1_1iface_1_1output.htm#a7c6dd12ef88398fc92d8c398a11ff356)).
+Una volta istanziata, puoi scrivere sull'intera interfaccia o su un suo singolo bit attraverso la funzione [**write**](http://www.rpihw.hackyourmind.org/classrpihw_1_1iface_1_1output.htm#a7c6dd12ef88398fc92d8c398a11ff356) ([2](http://www.rpihw.hackyourmind.org/classrpihw_1_1iface_1_1output.htm#a0752d367f1ad894b07a378290b9efc60)).
 ```cpp
 // Scrivo un nibble di dati (uscita = 1111)
 out.write( 0x0F );

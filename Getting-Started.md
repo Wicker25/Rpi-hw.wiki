@@ -5,7 +5,6 @@
 - [Building your Rpi-hw project with CMake](#building-your-rpi-hw-project-with-cmake)
 
 ## <a name="raspberry-pis-gpio-connector"/> Raspberry Pi's GPIO connector
-Il connettore GPIO della Raspberry Pi offre ben 17 pin di I/O: 
 The Raspberry Pi's GPIO connector provides 17 I/O pins:
 
 [![Raspberry Pi's GPIOs](http://www.hackyourmind.org/img/gpio_pins_preview.png)](http://www.hackyourmind.org/img/gpio_pins.png)

@@ -22,8 +22,7 @@ $ sudo apt-get install g++-4.7 cmake libfreetype6-dev libgraphicsmagick++1-dev d
 
 Then, set the default `g++` version:
 ```text
-$ sudo rm /usr/bin/g++
-$ sudo ln -s /usr/bin/g++-4.7 /usr/bin/g++
+$ sudo ln -fs /usr/bin/g++-4.7 /usr/bin/g++
 ```
 
 ## <a name="get-the-latest-release"/> Get the latest release

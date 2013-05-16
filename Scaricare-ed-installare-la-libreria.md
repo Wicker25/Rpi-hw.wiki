@@ -9,7 +9,7 @@
 ## <a name="prerequisiti"/> Prerequisiti
 Per compilare ed installare la libreria Rpi-hw sulla tua Raspberry Pi avrai bisogno di alcune dipendenze:
 
-- **gcc** (4.7 o superiore, o il tuo compilatore C++11 preferito)
+- **g++** (4.7 o superiore, o il tuo compilatore C++11 preferito)
 - **cmake** (2.6 o superiore)
 - **FreeType 2** - per usare i font standard (opzionale)
 - **GraphicsMagick++** - per gestire diversi formati di immagine (opzionale)
@@ -17,7 +17,13 @@ Per compilare ed installare la libreria Rpi-hw sulla tua Raspberry Pi avrai biso
 
 Su Raspbian (o Debian) puoi utilizzare `apt` per installare tutte le dipendenze in una volta sola:
 ```text
-$ sudo apt-get install gcc-4.7 cmake libfreetype6-dev libgraphicsmagick++1-dev doxygen
+$ sudo apt-get install g++-4.7 cmake libfreetype6-dev libgraphicsmagick++1-dev doxygen
+```
+
+Quindi imposta la versione di default di `g++`:
+```text
+$ sudo rm /usr/bin/g++
+$ sudo ln -s /usr/bin/g++-4.7 /usr/bin/g++
 ```
 
 ## <a name="ottenere-l-ultimo-rilascio"/> Ottenere l'ultimo rilascio

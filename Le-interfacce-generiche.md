@@ -1,6 +1,6 @@
 **[Home](Home IT) > [Documentazione](Documentazione) > [Le interfacce generiche](Le interfacce generiche)** [(English)](The generic interfaces)
 
-La libreria Rpi-hw fornisce alcune interfacce di alto livello con cui è possibile inviare e ricevere dati attraverso il connettore GPIO. Un dispositivo, come vedremo in seguito, potrà essere guidato usando una classe che fa uso di queste interfacce.
+La libreria Rpi-hw fornisce alcune interfacce di alto livello con cui è possibile inviare e ricevere dati attraverso il connettore GPIO. Un dispositivo, come vedremo in seguito, potrà essere guidato con una classe che fa uso di queste interfacce.
 
 ## <a name="l-interfaccia-di-uscita"/> L'interfaccia di uscita
 L'interfaccia generica per la scrittura nel connettore GPIO è fornita dalla classe [**rpihw::output**](http://www.rpihw.hackyourmind.org/classrpihw_1_1iface_1_1output.htm). Attraverso questa classe puoi scrivere su un insieme di pin di uscita come se si trattasse di una porta indipendente. Il metodo costruttore principale accetta come unico argomento la lista dei GPIO a partire dal bit meno significativo. La modalità dei GPIO verrà automaticamente cambiata.

@@ -8,7 +8,7 @@ The simplest interface to the GPIO connector is the class [**rpihw::gpio**](http
 - [Enable pull-up/down resistor of a input pin](#enable-pull-up-down-resistor-of-a-input-pin)
 
 ## <a name="set-the-mode-of-a-gpio"/> Set the mode of a GPIO
-The method [**setup**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) allows you to set the work mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new work mode to be set.
+The method [**setup**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) allows you to set the working mode of a GPIO, by deciding if it must be used as output or input pin. The needed arguments are the GPIO number and the new working mode to be set.
 ```cpp
 // Use the Rpi-hw namespace
 using namespace rpihw;

@@ -11,11 +11,11 @@ Per compilare ed installare Rpi-hw sulla tua Raspberry Pi avrai bisogno di soddi
 
 - **g++** (4.7 o superiore, o il tuo compilatore C++11 preferito)
 - **cmake** (2.6 o superiore)
-- **FreeType 2** - per usare i font standard (opzionale)
-- **GraphicsMagick++** - per gestire diversi formati di immagine (opzionale)
+- **FreeType 2** - per usare i font standard (*opzionale*)
+- **GraphicsMagick++** - per gestire diversi formati di immagine (*opzionale*)
 - **doxygen** (solo se hai intenzione di generare una copia locale della documentazione)
 
-Su Raspbian (o Debian) puoi recuperarle utilizzando `apt`. È sufficiente lanciare da un terminale il seguente comando:
+Su Raspbian (o Debian) puoi recuperarle tutte utilizzando `apt`. È sufficiente lanciare da un terminale il seguente comando:
 ```text
 $ sudo apt-get install g++-4.7 cmake libfreetype6-dev libgraphicsmagick++1-dev doxygen
 ```
@@ -25,7 +25,7 @@ $ sudo ln -fs /usr/bin/g++-4.7 /usr/bin/g++
 ```
 
 ## <a name="ottenere-l-ultimo-rilascio"/> Ottenere l'ultimo rilascio
-Per ottenere i sorgenti dell'ultimo rilascio della libreria puoi semplicemente clonare il suo repository git, usando il comando:
+Puoi ottenere gli ultimi sorgenti della libreria clonando il suo repository git, con il seguente comando:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
@@ -36,7 +36,7 @@ $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="compilare-la-libreria-con-cmake"/> Compilare la libreria con CMake
-Una volta che hai ottenuto i sorgenti della libreria ed hai recuperato tutte le dipendenze necessarie, puoi procedere con la compilazione vera e propria. Per prima cosa, spostati all'interno della cartella contenente i sorgenti:
+Una volta ottenuti i sorgenti della libreria e recuperate tutte le dipendenze necessarie, puoi procedere con la compilazione vera e propria. Per prima cosa, spostati all'interno della cartella contenente i sorgenti:
 ```text
 $ cd Rpi-hw*
 ```
@@ -48,25 +48,25 @@ Se il numero di revisione della tua Raspberry Pi non viene automaticamente rilev
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
-In modo simile puoi decidere di compilare la libreria escludendo il supporto per *FreeType* o *GraphicsImage++*, attraverso le direttive `USE_FREETYPE` o `USE_MAGICK`. Per esempio:
+In modo analogo, puoi scegliere di compilare la libreria escludendo il supporto per *FreeType* o *GraphicsImage++*, attraverso le direttive `USE_FREETYPE` o `USE_MAGICK`. Per esempio utilizzando:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
-A questo punto, puoi dar inizio alla compilazione, lanciando:
+A questo punto, puoi dar inizio alla compilazione lanciando:
 ```text
 $ make
 ```
-Se lo desideri, inoltre, puoi generare una copia locale della documentazione attraverso `doxygen`, utilizzando il comando:
+Se lo desideri, inoltre, puoi generare una copia locale della documentazione utilizzando `doxygen`, con il comando:
 ```text
 $ make doc
 ```
 
 ## <a name="installare-la-libreria"/> Installare la libreria
-Una volta che la compilazione è andata a buon fine, puoi installare la libreria sul tuo sistema operativo, eseguendo:
+Una volta che la compilazione è andata a buon fine, puoi installare la libreria sul tuo sistema operativo eseguendo:
 ```text
 $ sudo make install
 ```
-Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti considerare l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire e successivamente installare un nuovo [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) della libreria.
+Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti considerare l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire, e successivamente installare, un nuovo [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) della libreria.
 
 ## <a name="compilare-gli-esempi"/> Compilare gli esempi
 Insieme ai sorgenti di Rpi-hw vengono forniti alcuni programmi d'esempio che mostrano il funzionamento della libreria. Puoi compilarli tutti in una sola volta eseguendo i seguenti comandi:

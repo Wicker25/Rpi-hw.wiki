@@ -36,7 +36,7 @@ $ tar -zxvf rpi-hw.tar.gz
 ```
 
 ## <a name="compilare-la-libreria-con-cmake"/> Compilare la libreria con CMake
-Una volta che hai ottenuto i sorgenti della libreria ed hai soddisfatto le dipendenze necessarie, puoi procedere con la compilazione vera e propria. Per prima cosa, spostati all'interno della cartella che contiene i sorgenti usando il comando:
+Una volta che hai ottenuto i sorgenti della libreria ed hai recuperato tutte le dipendenze necessarie, puoi procedere con la compilazione vera e propria. Per prima cosa, spostati all'interno della cartella contenente i sorgenti:
 ```text
 $ cd Rpi-hw*
 ```
@@ -44,7 +44,7 @@ Quindi usa `cmake` per generare i makefiles necessari alla compilazione:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr
 ```
-Se il numero di revisione della tua Raspberry Pi non viene automaticamente rilevato, puoi specificarlo manualmente aggiungendo la direttiva `RPI_REVISION` agli argomenti di CMake. Ad esempio:
+Se il numero di revisione della tua Raspberry Pi non viene automaticamente rilevato, puoi specificarlo manualmente aggiungendo la direttiva `RPI_REVISION` agli argomenti di CMake. Per esempio:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
@@ -52,21 +52,21 @@ In modo simile puoi decidere di compilare la libreria escludendo il supporto per
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
-A questo punto puoi dar inizio alla compilazione, lanciando:
+A questo punto, puoi dar inizio alla compilazione, lanciando:
 ```text
 $ make
 ```
-Se lo desideri, inoltre, puoi generare una copia della documentazione ufficiale `doxygen`, utilizzando il seguente comando:
+Se lo desideri, inoltre, puoi generare una copia locale della documentazione attraverso `doxygen`, utilizzando il comando:
 ```text
 $ make doc
 ```
 
 ## <a name="installare-la-libreria"/> Installare la libreria
-Una volta che la compilazione è andata a buon fine, puoi installare la libreria sul tuo sistema operativo:
+Una volta che la compilazione è andata a buon fine, puoi installare la libreria sul tuo sistema operativo, eseguendo:
 ```text
 $ sudo make install
 ```
-Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti prendere in considerazione l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire (e successivamente installare) un [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) della libreria.
+Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti considerare l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire e successivamente installare un nuovo [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) della libreria.
 
 ## <a name="compilare-gli-esempi"/> Compilare gli esempi
 Insieme ai sorgenti di Rpi-hw vengono forniti alcuni programmi d'esempio che mostrano il funzionamento della libreria. Puoi compilarli tutti in una sola volta eseguendo i seguenti comandi:

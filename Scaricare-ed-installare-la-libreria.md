@@ -25,7 +25,7 @@ $ sudo ln -fs /usr/bin/g++-4.7 /usr/bin/g++
 ```
 
 ## <a name="ottenere-l-ultimo-rilascio"/> Ottenere l'ultimo rilascio
-Per ottenere gli ultimi sorgenti della libreria puoi semplicemente clonare il repository git, eseguendo il comando:
+Per ottenere i sorgenti dell'ultimo rilascio della libreria puoi semplicemente clonare il suo repository git, usando il comando:
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```

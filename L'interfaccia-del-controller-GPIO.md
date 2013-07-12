@@ -1,6 +1,6 @@
 **[Home](Home IT) > [Documentazione](Documentazione) > [L'interfaccia del controller GPIO](L'interfaccia del controller GPIO)** [(English)](The GPIO controller interface)
 
-L'interfaccia più semplice al connettore GPIO è rappresentata dalla classe [**rpihw::gpio**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm). Si tratta di un struttura che ricalca in modo fedele il funzionamento del connettore, senza nessun tipo di astrazione. Una volta istanziata, avrai a disposizione diversi metodi per gestire i GPIO della tua Raspberry Pi.
+L'interfaccia più semplice al connettore GPIO è rappresentata dalla classe [**rpihw::gpio**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm). Si tratta di un struttura che ricalca in modo fedele il funzionamento del connettore senza nessun tipo di astrazione. Una volta istanziata, avrai a disposizione diversi metodi per gestire i GPIO della tua Raspberry Pi.
 
 - [Impostare la modalità di un GPIO](#impostare-la-modalita-di-un-gpio)
 - [Impostare lo stato di un pin di uscita](#impostare-lo-stato-di-un-pin-di-uscita)

@@ -7,7 +7,7 @@
 - [Compilare gli esempi](#compilare-gli-esempi)
 
 ## <a name="prerequisiti"/> Prerequisiti
-Per compilare ed installare Rpi-hw sulla tua Raspberry Pi avrai bisogno di soddisfare alcune dipendenze:
+Per compilare ed installare Rpi-hw sulla tua Raspberry Pi dovrai soddisfare alcune dipendenze:
 
 - **g++** (4.7 o superiore, o il tuo compilatore C++11 preferito)
 - **cmake** (2.6 o superiore)

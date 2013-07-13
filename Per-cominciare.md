@@ -12,7 +12,7 @@ Il connettore GPIO della Raspberry Pi offre ben 17 pin di I/O:
 Puoi trovare maggiori informazioni sull'hardware della Raspberry Pi sul wiki a [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creare-il-tuo-primo-programma"/> Creare il tuo primo programma
-Il codice sottostante è un esempio di "Hello world": un semplice programma che fa lampeggiare un LED. Controlla il LED attraverso il GPIO #11 usando la classe [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), l'interfaccia più semplice al connettore GPIO.
+Il codice seguente è un semplice "Hello world", un programma che consente di far lampeggiare un LED collegato ad un GPIO della scheda. Il LED è collegato al GPIO #11 e viene controllato attraverso la classe [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), l'interfaccia più semplice con cui poter accedere al connettore GPIO.
 ```cpp
 // Includo alcuni header 
 #include <rpi-hw.hpp>

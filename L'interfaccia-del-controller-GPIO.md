@@ -1,6 +1,6 @@
 **[Home](Home IT) > [Documentazione](Documentazione) > [L'interfaccia del controller GPIO](L'interfaccia del controller GPIO)** [(English)](The GPIO controller interface)
 
-L'interfaccia più semplice al connettore GPIO è rappresentata dalla classe [**rpihw::gpio**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm). Si tratta di un struttura che ricalca in modo fedele il funzionamento del connettore senza nessun tipo di astrazione. Una volta istanziata avrai a disposizione diversi metodi per gestire i GPIO della tua Raspberry Pi.
+L'interfaccia più semplice per accedere al connettore GPIO è la classe [**rpihw::gpio**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm). Si tratta di un struttura che ricalca in modo fedele il funzionamento del connettore, senza nessun tipo di astrazione. Una volta istanziata avrai a disposizione diversi metodi con cui poter gestire i GPIO della tua Raspberry Pi.
 
 - [Impostare la modalità di un GPIO](#impostare-la-modalita-di-un-gpio)
 - [Impostare lo stato di un pin di uscita](#impostare-lo-stato-di-un-pin-di-uscita)
@@ -8,7 +8,7 @@ L'interfaccia più semplice al connettore GPIO è rappresentata dalla classe [**
 - [Abilitare la resistenza pull-up/down di un pin di ingresso](#abilitare-la-resistenza-pull-up-down-di-un-pin-di-ingresso)
 
 ## <a name="impostare-la-modalita-di-un-gpio"/> Impostare la modalità di un GPIO
-Il metodo [**setup**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) permette di impostare la modalità di lavoro di un GPIO, ossia di decidere se quest'ultimo dovrà essere utilizzato come pin di ingresso o di uscita. I parametri richiesti sono il numero associato al GPIO e la nuova modalità di lavoro che gli si vuole assegnare.
+Il metodo [**setup**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a54dc3793f5580a0b1d30305092cac9f5) permette di impostare la modalità di lavoro di un GPIO, ossia di decidere come quest'ultimo sarà utilizzato, se come pin di ingresso o di uscita. I parametri richiesti sono il numero identificativo associato al GPIO e la nuova modalità di lavoro che gli si vuole assegnare.
 ```cpp
 // Uso il namespace di Rpi-hw
 using namespace rpihw;
@@ -24,7 +24,7 @@ io.setup( 9, gpio::INPUT );
 ```
 
 ## <a name="impostare-lo-stato-di-un-pin-di-uscita"/> Impostare lo stato di un pin di uscita
-Puoi modificare lo stato logico di un pin di uscita usando il metodo [**write**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98). Quest'ultimo, oltre al numero del GPIO, richiede un parametro booleano che rappresenta il nuovo stato logico.
+Puoi modificare lo stato logico di un pin di uscita utilizzando il metodo [**write**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a6606cdd185bcbc3364a1183bfb19fd98). Quest'ultimo, oltre al numero identificativo del GPIO, accetta un parametro booleano che rappresenta il nuovo stato logico.
 ```cpp
 // Imposto l'uscita del GPIO #11 al livello alto
 io.write( 11, gpio::HIGH );
@@ -40,14 +40,14 @@ io.write( 11, 0 );
 ```
 
 ## <a name="leggere-lo-stato-di-un-pin-di-ingresso"/> Leggere lo stato di un pin di ingresso
-Con il metodo [**read**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a63e5e328af13db74a9205f64c9c94d51), invece, puoi leggere lo stato logico di un pin di ingresso.
+Con il metodo [**read**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a63e5e328af13db74a9205f64c9c94d51) puoi leggere lo stato logico di un pin di ingresso. Tale metodo accetta come unico parametro il numero identificativo del GPIO di cui si vuole leggere lo stato d'ingresso.
 ```cpp
 // Leggo lo stato del GPIO #9
 bool state = io.read(9);
 ```
 
 ## <a name="abilitare-la-resistenza-pull-up-down-di-un-pin-di-ingresso"/> Abilitare la resistenza pull-up/down di un pin di ingresso
-I GPIO della Raspberry Pi hanno una resistenza interna di pull-up o di pull-down che può essere utilizzata per garantire il livello logico di un pin di ingresso nei casi di alta impedenza o di circuito aperto. E' possibile abilitare tale resistenza su un pin di ingresso usando il metodo [**setPullUpDown**](http://www.hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a31c618f871d09036791f2bebe34940e8).
+I GPIO della Raspberry Pi hanno una resistenza interna di pull-up (o di pull-down) che può essere azionata per garantire il livello logico di un pin di ingresso, nel caso in cui si verifichi una situazione di alta impedenza o il circuito ad esso collegato risulti aperto. E' possibile abilitare tale resistenza su un pin di ingresso usando il metodo [**setPullUpDown**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm#a31c618f871d09036791f2bebe34940e8).
 ```cpp
 // Uso la resistenza di pull-up sul GPIO #9
 io.setPullUpDown( 9, gpio::PULL_UP );

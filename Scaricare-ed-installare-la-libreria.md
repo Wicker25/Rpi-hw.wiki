@@ -29,7 +29,7 @@ Puoi ottenere gli ultimi sorgenti della libreria clonando il suo repository git,
 ```text
 $ git clone https://github.com/Wicker25/Rpi-hw
 ```
-In alternativa, puoi scaricarli sotto forma di archivio compresso ed estrarli usando i seguenti comandi:
+In alternativa, puoi scaricarli sotto forma di archivio compresso ed estrarli utilizzando i seguenti comandi:
 ```text
 $ wget https://github.com/Wicker25/Rpi-hw/archive/master.tar.gz -O rpi-hw.tar.gz
 $ tar -zxvf rpi-hw.tar.gz
@@ -44,7 +44,7 @@ Quindi usa `cmake` per generare i makefiles necessari alla compilazione:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr
 ```
-Se il numero di revisione della tua Raspberry Pi non viene automaticamente riconosciuto, puoi specificarlo manualmente aggiungendo la direttiva `RPI_REVISION` agli argomenti di CMake. Ad esempio:
+Se il numero di revisione della tua Raspberry Pi non viene automaticamente rilevato, puoi specificarlo manualmente aggiungendo la direttiva `RPI_REVISION` agli argomenti di CMake. Ad esempio:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
@@ -66,10 +66,10 @@ Una volta che la compilazione è andata a buon fine, puoi installare la libreria
 ```text
 $ sudo make install
 ```
-Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti considerare l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire, e successivamente installare, un nuovo [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) che contiene libreria.
+Nel caso in cui tu stia utilizzando un sistema operativo basato su Debian, ad esempio Raspbian, potresti considerare l'idea di utilizzare il comando `checkinstall` al posto di `make install`, in modo da costruire, e successivamente installare, un nuovo [pacchetto Debian](https://it.wikipedia.org/wiki/Deb) che contenga libreria.
 
 ## <a name="compilare-gli-esempi"/> Compilare gli esempi
-Insieme ai sorgenti di Rpi-hw vengono forniti alcuni programmi d'esempio che mostrano il funzionamento della libreria. Puoi compilarli tutti in una sola volta eseguendo i seguenti comandi:
+Insieme ai sorgenti di Rpi-hw vengono forniti alcuni programmi d'esempio che mostrano il funzionamento della libreria. Puoi compilarli tutti in una sola volta utilizzando i seguenti comandi:
 ```text
 $ cd examples
 $ cmake .

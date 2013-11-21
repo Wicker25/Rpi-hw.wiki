@@ -1,4 +1,4 @@
-**[Home](Home) > [Getting Started](Getting Started)** [(Italiano)](Per cominciare)
+**[Home](Home) > [Getting started](Getting started)** [(Italiano)](Per cominciare)
 
 - [Raspberry Pi's GPIO connector](#raspberry-pis-gpio-connector)
 - [Creating your first program](#creating-your-first-program)

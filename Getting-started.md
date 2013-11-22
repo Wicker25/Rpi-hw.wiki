@@ -12,7 +12,7 @@ The Raspberry Pi's GPIO connector provides 17 I/O pins:
 You can find more information about Raspberry Pi's hardware on wiki at [http://elinux.org](http://elinux.org/RPi_Low-level_peripherals).
 
 ## <a name="creating-your-first-program"/> Creating your first program
-The below program is an "Hello world" example: a simple software to blink a LED. It controls the LED through the GPIO #11 using the class [**rpihw::gpio**](http://www.rpihw.hackyourmind.org/classrpihw_1_1gpio.htm), the simplest interface to the GPIO connector.
+The below program is an "Hello world" example: a simple software to blink a LED. It controls the LED through the GPIO #11 using the singleton [**rpihw::gpio**](http://hackyourmind.org/rpi-hw/classrpihw_1_1gpio.htm), the simplest interface to the GPIO connector.
 ```cpp
 // Include some header files
 #include <rpi-hw.hpp>
@@ -26,22 +26,22 @@ int
 main( int argc, char *args[] ) {
 
     // GPIO controller interface
-    gpio io;
+    gpio &io = gpio::get();
 
     // Set the output GPIO to the LED
-    io.setup( 11, gpio::OUTPUT );
+    io.setup( 11, OUTPUT );
 
     // Main loop
     for ( ;; ) {
 
         // Turn it on
-        io.write( 11, gpio::HIGH );
+        io.write( 11, HIGH );
 
         // Wait some time
         time::sleep(1);
 
         // Turn it off
-        io.write( 11, gpio::LOW );
+        io.write( 11, LOW );
 
         // Wait some time
         time::sleep(1);

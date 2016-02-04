@@ -11,7 +11,7 @@ To compile and install Rpi-hw library on your Raspberry Pi you need some depende
 
 - **g++** (4.7 or higher, or your favorite C++11 compiler)
 - **cmake** (2.6 or higher)
-- **FreeType 2** - to support standard fonts (optional)
+- **FreeType** - to support standard fonts (optional)
 - **GraphicsMagick++** - to handle several image formats (optional)
 - **doxygen** (only if you want to build the documentation locally)
 
@@ -49,10 +49,33 @@ If Raspberry Pi revision number was not automatically recognized, you can manual
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DRPI_REVISION=0x1234
 ```
-Similarly, you can compile the library without *FreeType* or *GraphicsImage++* support, through the directives `USE_FREETYPE` and `USE_MAGICK`. For example:
+Similarly, you can compile the library without *FreeType* or *GraphicsImage++* support, through the directives `DUSE_FREETYPE=OFF` and `DUSE_MAGICK=ON`. For example:
 ```text
 $ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DUSE_FREETYPE=OFF -DUSE_MAGICK=ON 
 ```
+
+if you get error could NOT find FREETYPE_INCLUDE_DIRS with -DUSE_FREETYPE=ON 
+
+```text
+The problem is cmake is < 3.0.1, 
+/usr/share/cmake-2.8/Modules/FindFreetype.cmake does not support latest freetype 6 paths. 
+
+To check you cmake version use, 
+$ cmake /V 
+
+cmake version 2.8.9 
+
+To upgrade  
+sudo apt-get update
+apt-get install cmake
+
+Problem is @ 4 Feb 16 version 2.8.9 is highest
+
+To fix manually extract and overwrite /usr/share/cmake-2.8/Modules/FindFreetype.cmake from 
+https://cmake.org/files/v3.5/cmake-3.5.0-rc1.tar.gz archive
+
+```
+
 Finally, compile the entire library by running:
 ```text
 $ make
